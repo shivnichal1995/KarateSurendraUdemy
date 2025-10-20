@@ -1,4 +1,5 @@
-Feature: Main feature using booking
+@restfulBookerApiAsserions
+Feature: Restful booker api assertions
 
   Background:
     # Call another feature file
@@ -64,6 +65,9 @@ Feature: Main feature using booking
     # 7) Assert key existence
     * match response contains { firstname: '#present', bookingdates: '#present' }
     * match response.bookingdates contains { checkin: '#present', checkout: '#present' }
+    # 8) Assert response header
+    Then match header Content-Type contains 'application/json'
+
 
 
 

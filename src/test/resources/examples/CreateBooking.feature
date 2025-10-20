@@ -24,4 +24,3 @@ Feature: Create booking
     When method post
     Then status 200
     * def bookingId = response.bookingid
-    * def result = { bookingId: bookingId }

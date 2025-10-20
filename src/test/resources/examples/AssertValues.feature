@@ -9,8 +9,8 @@ Feature: Validate key counts in complex JSON with simple and array values
         "status": "success",
         "timestamp": "2025-10-10T12:00:00Z",
         "users": [
-          { "id": 1, "name": "u11Alice", "age": 25 },
-          { "id": 2, "name": "u11Bob", "age": 30, "city": "New York" }
+          { "id": 1, "name": "User_Alice", "age": 25 },
+          { "id": 2, "name": "User_Bob", "age": 30, "city": "New York" }
         ],
         "products": [
           { "product": "Laptop", "price": 1200, "brand": "Dell", "stock": 50 },
@@ -31,8 +31,8 @@ Feature: Validate key counts in complex JSON with simple and array values
     * def user0KeyCount = karate.sizeOf(Object.keys(user0))
     * match user0KeyCount == 3
 
-    # Match every name in the user h+contains 'u11'
-    And match each complexJson.users[*].name contains "u11"
+    # Match every name in the user array contains 'User_'
+    And match each complexJson.users[*].name contains "User_"
 
 
 
