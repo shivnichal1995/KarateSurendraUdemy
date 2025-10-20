@@ -21,6 +21,7 @@ Feature: Main feature using booking
     # ------------------------------------------------------------------------------------------------------------------
     # 2) Assert status code
     Then status 200
+
     # ------------------------------------------------------------------------------------------------------------------
     # 3) Assert data types of all the field in the response or schema of a response
     * match response ==
