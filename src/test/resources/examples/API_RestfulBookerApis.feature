@@ -3,7 +3,7 @@ Feature: Restful booker api assertions
 
   Background:
     # Call another feature file
-    * def createBookingResult = callonce read('CreateBooking.feature')
+    * def createBookingResult = callonce read('API_PostCreateBooking.feature')
     * def bookingId = createBookingResult.bookingId
     * print 'Booking ID:', bookingId
 
@@ -75,11 +75,11 @@ Feature: Restful booker api assertions
 
   # Difference between call and call once:
   # Call: Always executes the called feature file (or JS function) every time it is encountered.
-  # * def result1 = call read('CreateBooking.feature')
-  # * def result2 = call read('CreateBooking.feature')  // runs again
+  # * def result1 = call read('API_PostCreateBooking.feature')
+  # * def result2 = call read('API_PostCreateBooking.feature')  // runs again
 
   # callonce: Executes the called feature only once, even if used multiple times in the same test context (e.g., Background or Scenario Outline loop).
-  # * def result1 = callonce read('CreateBooking.feature')
-  # * def result2 = callonce read('CreateBooking.feature')  // NOT run again, result is reused
+  # * def result1 = callonce read('API_PostCreateBooking.feature')
+  # * def result2 = callonce read('API_PostCreateBooking.feature')  // NOT run again, result is reused
 
 

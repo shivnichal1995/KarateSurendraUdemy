@@ -1,3 +1,4 @@
+@sampleGetRequest
 Feature: Sample GET API test
   Background:
   // Disable SSL verification:

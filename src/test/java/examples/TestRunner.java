@@ -15,13 +15,13 @@ public class TestRunner {
         This tells Karate: “Look for the feature file relative to the location of the current Java class.”
         This way, Karate knows the path to the feature file is relative to the Java class file’s package.
          */
-        //return Karate.run("AssertGetAllBookingIdsApi").relativeTo(getClass());
-        return Karate.run().tags("@matchExamples").relativeTo(getClass());
+        //return Karate.run("MatchExamples").relativeTo(getClass());
+        return Karate.run().tags("@ui1").relativeTo(getClass());
 
         /*
          * We can give absolute path of a feature file like below without relativeTo(getClass()
          */
-        //return Karate.run("classpath:examples/GetRequests.feature");
+        //return Karate.run("classpath:examples/.feature");
     }
 
 }
